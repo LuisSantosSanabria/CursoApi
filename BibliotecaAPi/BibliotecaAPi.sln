@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BibliotecaAPi", "BibliotecaAPi\BibliotecaAPi.csproj", "{683D5516-3AFD-411E-B9A8-DB98DA90882F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{683D5516-3AFD-411E-B9A8-DB98DA90882F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{683D5516-3AFD-411E-B9A8-DB98DA90882F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{683D5516-3AFD-411E-B9A8-DB98DA90882F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{683D5516-3AFD-411E-B9A8-DB98DA90882F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3C2FA62C-B5DC-44C9-A71B-AAFD84179626}
+	EndGlobalSection
+EndGlobal
